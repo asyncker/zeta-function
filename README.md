@@ -593,6 +593,8 @@ ptlim(n) \sim \lceil x \cdot (\ln(x) + \ln(\ln(x)) - 1)\rceil
 a = 2^{n} \cdot 5^{m} \text{(all non-periodic fractions in the 10-adics)}
 ```
 
+<br \>any-adic numbers:
+
 Set coordinate by initial numbers: (naturals, fibonacci, squares, prime, random and etc.). Add ℤ, ℚ, 𝕀, ℂ between sequence
 ```math
 n_p = \{ - \infty \dots, -11, -7, -5, -3, -2, \pm 0, +2, +3, +5, +7, +11, \dots + \infty \}
@@ -689,6 +691,14 @@ family of gamma 1 / (z · e^wz · ∏ₛ((1 + z/n) · e^(−z/n))) (if x<0 switc
 
 ```math
 \mathrm{sinh}(z, s = \{2,3,5,7...\}) = z \prod_{n=s} \left(1 + \frac{z^{2}}{\pi^{2} n^{2}}\right)
+```
+
+unique decomposition
+```
+12 = 3 * 2 * 2 (prime)
+12 = 8 + 3 + 1 (fib)
+12 = 2^3 + 2^2 (base-2)
+12 = 3! * 2 (factorial)
 ```
 
 epsilon and omega numbers:
