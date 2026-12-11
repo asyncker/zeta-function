@@ -593,7 +593,7 @@ ptlim(n) \sim \lceil x \cdot (\ln(x) + \ln(\ln(x)) - 1)\rceil
 a = 2^{n} \cdot 5^{m} \text{(all non-periodic fractions in the 10-adics)}
 ```
 
-<br \>any-adic numbers:
+any-adic numbers:
 
 Set coordinate by initial numbers: (naturals, fibonacci, squares, prime, random and etc.). Add ℤ, ℚ, 𝕀, ℂ between sequence
 ```math
