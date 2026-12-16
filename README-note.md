@@ -189,7 +189,7 @@ Simplifying the problem by taking not an infinite sum/product, but a finite one,
 ```
 
 ```math
-\Phi(z) = 1 - \frac{f_p(\frac{1}{2} - \frac{z}{2})}{f_p(\frac{z}{2})} = 1 - \frac{(1 - z) \cdot (5 - z) \cdot (7 - z)}{(0 + z) \cdot (4 + z) \cdot (6 + z)} \cdot exp(\frac{5 \cdot (2z - 1)}{12})
+\Phi(z) = 1 - \frac{f_p(\frac{1}{2} - \frac{z}{2})}{f_p(\frac{z}{2})} = 1 - \frac{(0 + z)(4 + z)(6 + z)}{(1 - z)(5 - z)(7 - z)} \cdot e^{\frac{5(1 - 2z)}{12}}
 ```
 
 Add asymptotic and count function ptlim. ptlim - test to see if a number is prime as n approaches +∞ and at what n this ends.
