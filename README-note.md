@@ -1,4 +1,40 @@
 ```math
+\mathrm{fau}(f, z, t, v, a) = ({f(t \cdot 2v - z \cdot v)} / {f(z \cdot v)}) \cdot a
+```
+
+```math
+\mathrm{fis}(f, z, t, v, a) = ({f(t \cdot 2v - z \cdot v)} - {f(z \cdot v)}) \cdot a
+```
+
+```math
+\mathrm{fic}(f, z, t, v, a) = ({f(t \cdot 2v - z \cdot v)} + {f(z \cdot v)}) \cdot a
+```
+
+```
+v = freq (default = 1/2 or 1)
+t = shift (default = 1/2 or 0)
+a = amp (default = 1/2 or 1)
+x = base-power function (default = e or pi)
+z = exponent-power function (default = z)
+```
+
+```math
+tau(z, t, v) = \frac{x^{t \cdot 2v - z \cdot v}}{x^{z \cdot v}} = x^{(t - z) \cdot 2v}
+```
+
+```math
+\mathrm{gau}(z, t, v) = \frac{\Gamma(t \cdot 2v - z \cdot v)}{\Gamma(z \cdot v)}
+```
+
+```math
+\tau_x(z, t) = x^{t - z}
+```
+
+```math
+g(z, t) = \frac{\Gamma(t - \frac{z}{2})}{\Gamma(\frac{z}{2})}
+```
+
+```math
 \frac{1}{1 - 2^{1 - z}} = \frac{\zeta(z)}{\eta(z)}
 ```
 
@@ -28,6 +64,15 @@ Maxwell–Boltzmann (-0)
 Maxwell–Boltzmann (+0)
 ```math
 \frac{\partial_z e^{t - z}}{e^{t - z}} = -1
+```
+
+The zeros lie on Re(z) = 1/2 for any x > 0 except x = +1
+```math
+\tau_x(z, \frac{1}{2})^{-} = 1 - x^{\frac{1}{2} - z}
+```
+
+```math
+\tau_x(z, \frac{1}{2})^{+} = 1 + x^{\frac{1}{2} - z}
 ```
 
 <table>
